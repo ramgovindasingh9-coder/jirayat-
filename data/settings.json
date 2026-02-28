@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "userId": "admin",
+      "name": "Administrator",
+      "password": "$2a$10$rOzJqZqZqZqZqZqZqZqZqOqZqZqZqZqZqZqZqZqZqZqZqZqZqZqZq",
+      "role": "Admin"
+    },
+    {
+      "userId": "user",
+      "name": "user",
+      "password": "$2a$10$udaB1avtin2m1BRIpmf2Kew/nkv/Va9.2uexZ7Q24OjVmsOz4oyFO",
+      "role": "Viewer"
+    },
+    {
+      "userId": "Ranjit",
+      "name": "Ranjit",
+      "password": "$2a$10$X8efpO9aPMhjvUwN/e17t.6Xs.E5ARJMZ7t0DlVewKTgdf7w41BmC",
+      "role": "Admin"
+    },
+    {
+      "userId": "Surendra",
+      "name": "Surendra",
+      "password": "$2a$10$1Kz5ucX7dcUiJvFNhnNS0.rW151PvHQB9xGHVOCmPAEzWcIeWp/ji",
+      "role": "Viewer"
+    },
+    {
+      "userId": "Umesh",
+      "name": "Umesh",
+      "password": "$2a$10$Ke9ep5eNTFh3N4phJsu2a.UJaR4HIb6wN2NciDQ4kMKargUeVj7Bq",
+      "role": "Viewer"
+    },
+    {
+      "userId": "Shiv",
+      "name": "Shiv",
+      "password": "$2a$10$EONWLQqI5EyiW2hjDXZQHupNxcnLViGR1LIMnoNJyTAIRN.LQN2BC",
+      "role": "Viewer"
+    },
+    {
+      "userId": "Jitendra",
+      "name": "Jitendra",
+      "password": "$2a$10$cPtTWtxaxaQQSbx7DyTRzeSrCCLsgs85FaXIQizTUCuVD.QT4ZtF.",
+      "role": "Admin"
+    },
+    {
+      "userId": "madhav",
+      "name": "madhav",
+      "password": "$2a$10$9hkCVekyQtGxGAzabr01eewySfx/wUHocggk3DG56mb4t2u8Rjwqe",
+      "role": "Viewer"
+    },
+    {
+      "userId": "Arjun",
+      "name": "Arjun",
+      "password": "$2a$10$Wz8IlUf9vUAYTLThklLL...RjvF0K0WnVRnRI4Wxx/MIlBE7c0/ky",
+      "role": "Viewer"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "1767395730703",
+    "sender": "admin",
+    "text": "नमस्कार 🙏  कृपया सबैजना समयमा नै किस्ता बुझाएर जरिवाना तिर्नबाट जोगिनु होला ।  धन्यवाद 🙏",
+    "attachment": null,
+    "timestamp": "2026-01-02T23:15:30.703Z",
+    "seenBy": [
+      "admin",
+      "Arjun",
+      "Ranjit",
+      "user",
+      "Umesh",
+      "Jitendra",
+      "madhav"
+    ]
+  },
+  {
+    "id": "1767615086908",
+    "sender": "user",
+    "text": "नमस्कार 🙏",
+    "attachment": null,
+    "timestamp": "2026-01-05T12:11:26.908Z",
+    "seenBy": [
+      "user",
+      "Ranjit",
+      "Jitendra",
+      "Umesh",
+      "admin",
+      "madhav"
+    ]
+  },
+  {
+    "id": "1767943090949",
+    "sender": "Jitendra",
+    "text": "नमस्कार 🙏, आज मिती 2082/9/25 गते २ जना नयाँ सदस्य थपियो। १)मुकेश कुमार सिंह महतो २) सरोज कुमार महतो , साथसाथै उहाँहरूले रु ३०० जरिवाना तिरेर प्रवेश गर्नु भएको जानकारी गराउन चाहन्छु र सत्रुधन राय को यो महिना मा पनि कुनै रकम भुक्तानी भएको छैन । आज सम्म को पुरै Update Software मार्फत प्रकाशन गरिएको छ ।",
+    "attachment": null,
+    "timestamp": "2026-01-09T07:19:56.082Z",
+    "seenBy": [
+      "Jitendra",
+      "Ranjit",
+      "user",
+      "Umesh",
+      "admin",
+      "madhav"
+    ],
+    "edited": true
+  }
+]
